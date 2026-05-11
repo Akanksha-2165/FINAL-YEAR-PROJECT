@@ -324,3 +324,5 @@ under Visvesvaraya Technological University (VTU). Not licensed for commercial u
 <!-- dashboard updated -->
 
 <!-- usage updated -->
+
+<!-- duration updated -->
